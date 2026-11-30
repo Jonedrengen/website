@@ -1,7 +1,14 @@
+from datetime import date
+
 from flask import Flask, render_template
 
 
 app = Flask(__name__)
+
+
+@app.context_processor
+def inject_current_year():
+    return {"current_year": date.today()}
 
 
 @app.route('/')

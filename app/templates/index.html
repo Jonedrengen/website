@@ -13,8 +13,7 @@
     <title>Jonedrengen</title>
 </head>
 <body>
-    <main id="home">
-        <section class="nav-animation-section">
+    <header class="nav-animation" id="home">
             <dotlottie-wc src="{{ url_for(endpoint='static', filename='animations/Science.lottie') }}"
                     speed="1"
                     style="width: 100px; height: 100px"
@@ -32,25 +31,29 @@
                 <a href="#section3">Contact</a>
 
             </nav>
-        </section>
-        <section class="hero-section">
+    </header>
+    <main>
+        <section class="hero">
             <div>
-                <h1 class="hero-section__title">Jon Sztuk Slotved</h1>
+                <h1 class="hero__title">Jon Sztuk Slotved</h1>
                 <p>
                     This website is currently under development :D
                 </p>
             </div>
-            <img class="hero-section__image" src="{{ url_for('static', filename='images/logo.jpeg') }}" alt="Jonedrengen">
+            <img class="hero__image" src="{{ url_for('static', filename='images/logo.jpeg') }}" alt="Jonedrengen">
         </section>
 
-        <section class="project-browsing-section">
-            <h2 class="project-browsing-section__title">Project browsing</h2>
+        <section class="project-browsing">
+            <h2 class="project-browsing__title">Project browsing</h2>
             <p>Jinja inputs here</p>
         </section>
     </main>
-    <footer class="footer">
-        <span>fotter</span>
-        <span>Leave the rest.</span>
+    <footer class="footer" id="section3">
+        <p class="footer__name">Jon Sztuk Slotved - <span class="footer__year">{{ current_year }}</span></p>
+        <div class="footer__links">
+            <a class="footer__link" href="https://github.com/Jonedrengen" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="footer__link" href="https://www.linkedin.com/in/jon-sztuk-slotved-a35210222/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
     </footer>
 </body>
 </html>
