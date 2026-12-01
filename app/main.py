@@ -8,7 +8,7 @@ app = Flask(__name__)
 
 @app.context_processor
 def inject_current_year():
-    return {"current_year": date.today()}
+    return {"current_year": date.today().year}
 
 
 @app.route('/')
