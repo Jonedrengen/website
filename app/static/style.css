@@ -20,7 +20,7 @@
     /* default spacing */
     --default-padding: 10px;
     --default-margin: 10px;
-    --default-border-radius: 10px;
+    --default-border-radius: 10%;
     
 }
 
@@ -39,9 +39,7 @@ main {
     display: flex;
     flex-direction: column;
     
-    /* main content spacing */
-    gap: 24px;
-    max-width: 1440px;
+
 }
 html {
     background-color: var(--warm-grey);
@@ -114,7 +112,7 @@ nav a:hover {
 .hero__image {
     width: auto;
     height: auto;
-    border-radius: 30px;
+    border-radius: 10%;
     margin: var(--default-margin);
     padding: var(--default-padding);
 
