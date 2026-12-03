@@ -93,7 +93,7 @@ p {
     background-color: var(--warm-grey);
 }
 
-/* Hero section styling (hero as in me.....) */
+/* Hero section */
 .hero {
     display: flex;
     justify-content: space-between;
@@ -102,12 +102,6 @@ p {
     border: 20px;
     border-radius: 20px;
 }
-.hero__title {
-    font-family: var(--font-header);
-    color: var(--greyish);
-    font-size: 48px;
-}
-
 .hero__image {
     max-width: 100%;
     height: auto;
@@ -116,7 +110,13 @@ p {
     padding: 5px;
 
 }
+.hero__title {
+    font-family: var(--font-header);
+    color: var(--greyish);
+    font-size: 48px;
+}
 
+/* Project browsing */
 .project-browsing {
     background-color: var(--taupe);
     border-radius: 20px;
@@ -166,9 +166,12 @@ p {
 }
 
 /* phone */
-@media (max-width: 750px) {
+@media (max-width: 800px) {
     .nav-animation {
         flex-direction: column;
+    }
+    .nav {
+        flex-wrap: wrap;
     }
     .hero {
         flex-direction: column;
