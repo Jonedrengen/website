@@ -70,28 +70,27 @@ p {
     background-color: var(--taupe);
 }
 
-nav {
+.nav {
     display: flex;
     justify-content: flex-start;
+    align-items: center;
     padding: var(--default-padding);
     margin: var(--default-margin);
     border-radius: var(--default-border-radius);
     background-color: var(--taupe);
 }
-nav a {
+.nav a {
     text-decoration: none;
+    text-transform: uppercase;
+    font-size: 20px;
     color: var(--greyish);
     background-color: var(--taupe);
     border-radius: var(--default-border-radius);
     padding: var(--default-padding);
     margin: var(--default-margin);
 }
-nav a:hover {
+.nav a:hover {
     background-color: var(--warm-grey);
-    border-radius: var(--default-border-radius);
-}
-.animation-container {
-    justify-content: right;
 }
 
 /* Hero section styling (hero as in me.....) */
@@ -110,11 +109,11 @@ nav a:hover {
 }
 
 .hero__image {
-    width: auto;
+    max-width: 100%;
     height: auto;
     border-radius: 10%;
-    margin: var(--default-margin);
-    padding: var(--default-padding);
+    margin: 5px;
+    padding: 5px;
 
 }
 
@@ -151,10 +150,6 @@ nav a:hover {
     font-family: var(--font-header);
     font-weight: 600;
 }
-.footer__year {
-    font-weight: 600;
-    font-family: var(--font-header);
-}
 .footer__links {
     display: flex;
     gap: 8px;
@@ -168,4 +163,11 @@ nav a:hover {
 }
 .footer__link:hover {
     background-color: var(--warm-grey);
+}
+
+/* phone */
+@media (max-width: 600px) {
+    .hero {
+        flex-direction: column;
+    }
 }
