@@ -167,6 +167,9 @@ p {
 
 /* phone */
 @media (max-width: 750px) {
+    .nav-animation {
+        flex-direction: column;
+    }
     .hero {
         flex-direction: column;
     }
