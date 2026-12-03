@@ -169,11 +169,15 @@ p {
 @media (max-width: 800px) {
     .nav-animation {
         flex-direction: column;
+        align-items: center;
     }
     .nav {
         flex-wrap: wrap;
     }
     .hero {
+        flex-direction: column;
+    }
+    .footer {
         flex-direction: column;
     }
 }
