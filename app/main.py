@@ -12,7 +12,9 @@ def inject_current_year():
 
 @app.route('/')
 def index():
-    return render_template("index.html")
+    return render_template("home.html")
+
+
 
 
 def main():

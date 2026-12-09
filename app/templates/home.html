@@ -1,0 +1,20 @@
+{% extends "index.html" %}
+
+{% block content %}
+<section class="hero">
+    <div>
+        <h1 class="hero__title">Jon Sztuk Slotved</h1>
+        <p>
+            This website is currently under development :D
+        </p>
+    </div>
+    <img class="hero__image" 
+         src="{{ url_for('static', filename='images/logo.jpeg') }}" 
+         alt="Jonedrengen">
+</section>
+
+<section id="project-browsing" class="project-browsing">
+    <h2 class="project-browsing__title">Project browsing</h2>
+    <div>{{ projects }}</div>
+</section>
+{% endblock %}

@@ -22,32 +22,18 @@
                     autoplay>
             </dotlottie-wc>
             <nav class="nav" aria-label="nav">
-                <a href="#home">Home</a>
+                <a href="{{ url_for('index') }}">Home</a>
 
                 <a href="#project-browsing">Projects</a>
 
                 <a href="#about">About</a>
 
                 <a href="#contact">Contact</a>
-
             </nav>
     </header>
-    <main>
-        <section class="hero">
-            <div>
-                <h1 class="hero__title">Jon Sztuk Slotved</h1>
-                <p>
-                    This website is currently under development :D
-                </p>
-            </div>
-            <img class="hero__image" src="{{ url_for('static', filename='images/logo.jpeg') }}" alt="Jonedrengen">
-        </section>
-
-        <section id="project-browsing" class="project-browsing">
-            <h2 class="project-browsing__title">Project browsing</h2>
-            <div>{{ projects }}</div>
-        </section>
-    </main>
+        <main>
+            {% block content %}{% endblock %}
+        </main>
     <footer class="footer" id="contact">
         <p class="footer__name">Jon Sztuk Slotved - {{ current_year }}</p>
         <div class="footer__links">
