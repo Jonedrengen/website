@@ -57,7 +57,9 @@ p {
     color: var(--greyish);
     font-size: 16px;
 }
-
+h1 {
+    font-family: var(--font-header);
+}
 
 /* Header with the animation and navigation, full width like the footer */
 .nav-animation {
