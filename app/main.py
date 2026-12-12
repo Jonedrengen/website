@@ -14,15 +14,15 @@ def inject_current_year():
 def index():
     return render_template("home.html")
 
-@app.route('/projects')
+@app.route('/projects/')
 def projects():
     return render_template("projects.html")
 
-@app.route('/about')
+@app.route('/about/')
 def about():
     return render_template("about.html")
 
-@app.route('/contact')
+@app.route('/contact/')
 def contact():
     return render_template("contact.html")
 
