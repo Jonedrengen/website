@@ -4,7 +4,7 @@
     --beige-white: #FFF5F5;
     --beige: #F7D6D0;
     --pinkish: #E2B4BD;
-    --greyish: #4A4A4A;
+    --greyish: #2b2626;
 
     /* Additional colors - source: https://color.adobe.com/explore?q=Neutral+Palette */
     --brown-dark: #40352C;
@@ -38,8 +38,7 @@ main {
     background-color: var(--warm-grey);
     display: flex;
     flex-direction: column;
-    
-
+    flex-grow: 1;
 }
 html {
     background-color: var(--warm-grey);
@@ -97,8 +96,11 @@ h1 {
 
 /* Hero section */
 .hero {
+    max-width: 60%;
+    margin-left: auto;
+    margin-right: auto;
     display: flex;
-    justify-content: space-between;
+    justify-content: left;
     background-color: var(--taupe);
     padding: var(--default-padding);
     border: 20px;
@@ -116,8 +118,18 @@ h1 {
     font-family: var(--font-header);
     color: var(--greyish);
     font-size: 48px;
+    margin-left: auto;
+    margin-right: auto;
 }
-
+.hero__list {
+    list-style: disc;
+}
+.hero__list-item {
+    margin-bottom: 10px;
+    font-family: var(--font-body);
+    color: var(--greyish);
+    font-size: 16px;
+}
 /* Project browsing */
 .project-browsing {
     background-color: var(--taupe);

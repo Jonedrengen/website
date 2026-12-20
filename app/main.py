@@ -1,5 +1,6 @@
 from datetime import date
 from flask import Flask, render_template
+from routes import *
 
 
 app = Flask(__name__)
