@@ -3,17 +3,15 @@
 {% block content %}
 <section class="hero">
     <div>
-        <h1 class="hero__title">Jon Sztuk Slotved</h1>
+        <h1 class="hero__title">{{ hero.title }}</h1>
         <ul class="hero__list">
-            <li class="hero__list-item">Data analyst at Statens Serum Institut, building pipelines for whole-genome sequencing data.</li>
-            <li class="hero__list-item">Works with Bash, Python, R and SQL</li>
-            <li class="hero__list-item">Experienced in AI-agent-driven development and analysis, using Copilot, Antigravity, Claude Code, Codex and local open-source agents like Hermes.</li>
-            <li class="hero__list-item">Personal projects are for learning and hand-coded, except where noted.</li>
+            {% for item in hero.highlights %}
+                <li class="hero__list-item">{{ item }}</li>
+            {% endfor %}
         </ul>
-
     </div>
-    <img class="hero__image" 
-         src="{{ url_for('static', filename='images/logo.jpeg') }}" 
-         alt="Jonedrengen">
+    <img class="hero__image"
+         src="{{ url_for('static', filename=hero.image) }}"
+         alt="{{ hero.image_alt }}">
 </section>
 {% endblock %}

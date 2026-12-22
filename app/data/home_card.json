@@ -1,0 +1,11 @@
+{
+  "title": "Jon Sztuk Slotved",
+  "highlights": [
+    "Data analyst at Statens Serum Institut, delevoping analytical pipelines for whole-genome sequencing data.",
+    "Works with Bash, Python, R and SQL",
+    "Experienced in AI-agent-driven development and analysis, using Copilot, Codex and local open-source agents like Hermes.",
+    "Used to working in UNIX systems and on compute clusters."
+  ],
+  "image": "images/logo.jpeg",
+  "image_alt": "Jonedrengen"
+}

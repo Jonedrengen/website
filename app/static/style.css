@@ -1,17 +1,15 @@
 :root {
-
-    /* basic palette */
-    --beige-white: #FFF5F5;
-    --beige: #F7D6D0;
-    --pinkish: #E2B4BD;
+    /* Color palette */
     --greyish: #2b2626;
-
-    /* Additional colors - source: https://color.adobe.com/explore?q=Neutral+Palette */
-    --brown-dark: #40352C;
     --taupe: #A69B92;
     --warm-grey: #D9D0C7;
-    --off-white: #F2EEEB;
-    --near-black: #0D0D0D;
+
+    /* Active colors by role */
+    --bg: var(--warm-grey);
+    --surface-bg: var(--taupe);
+    --header-footer-bg: var(--taupe);
+    --hover-bg: var(--warm-grey);
+    --text-color: var(--greyish);
     
     /* Fonts */
     --font-header: 'DM Sans', sans-serif;
@@ -35,13 +33,12 @@ main {
     /* 20px on the sides, since the body has no margin */
     margin-left: 20px;
     margin-right: 20px;
-    background-color: var(--warm-grey);
     display: flex;
     flex-direction: column;
     flex-grow: 1;
 }
 html {
-    background-color: var(--warm-grey);
+    background-color: var(--bg);
 }
 /* flex column lets the footer sit at the very bottom, even on short pages */
 body {
@@ -50,10 +47,10 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    font-family: var(--font-body);
+    color: var(--text-color);
 }
 p {
-    font-family: var(--font-body);
-    color: var(--greyish);
     font-size: 16px;
 }
 h1 {
@@ -68,30 +65,26 @@ h1 {
     padding-bottom: var(--default-padding);
     padding-left: 30px;
     padding-right: 30px;
-    background-color: var(--taupe);
+    background-color: var(--header-footer-bg);
 }
 
 .nav {
     display: flex;
-    justify-content: flex-start;
     align-items: center;
     padding: var(--default-padding);
     margin: var(--default-margin);
-    border-radius: var(--default-border-radius);
-    background-color: var(--taupe);
 }
 .nav a {
     text-decoration: none;
     text-transform: uppercase;
     font-size: 20px;
-    color: var(--greyish);
-    background-color: var(--taupe);
+    color: var(--text-color);
     border-radius: var(--default-border-radius);
     padding: var(--default-padding);
     margin: var(--default-margin);
 }
 .nav a:hover {
-    background-color: var(--warm-grey);
+    background-color: var(--hover-bg);
 }
 
 /* Hero section */
@@ -100,47 +93,31 @@ h1 {
     margin-left: auto;
     margin-right: auto;
     display: flex;
-    justify-content: left;
-    background-color: var(--taupe);
-    padding: var(--default-padding);
-    border: 20px;
+    background-color: var(--surface-bg);
     border-radius: 20px;
 }
 .hero__image {
     max-width: 100%;
     height: auto;
-    border-radius: 10%;
-    margin: 5px;
-    padding: 5px;
+    border-radius: 4%;
+    margin: 2px;
+    padding: 2px;
 
 }
 .hero__title {
     font-family: var(--font-header);
-    color: var(--greyish);
     font-size: 48px;
-    margin-left: auto;
-    margin-right: auto;
-}
-.hero__list {
-    list-style: disc;
 }
 .hero__list-item {
     margin-bottom: 10px;
-    font-family: var(--font-body);
-    color: var(--greyish);
     font-size: 16px;
 }
 /* Project browsing */
 .project-browsing {
-    background-color: var(--taupe);
+    background-color: var(--surface-bg);
     border-radius: 20px;
     display: flex;
     flex-direction: column;
-}
-
-.project-browsing__title {
-    font-family: var(--font-body);
-    color: var(--greyish);
 }
 
 /* Footer */
@@ -156,7 +133,7 @@ h1 {
     padding-bottom: var(--default-padding);
     padding-left: 30px;
     padding-right: 30px;
-    background-color: var(--taupe);
+    background-color: var(--header-footer-bg);
 }
 .footer__name {
     margin-top: 4px;
@@ -170,17 +147,21 @@ h1 {
 }
 .footer__link {
     font-family: var(--font-header);
-    color: var(--greyish);
+    color: var(--text-color);
     text-decoration: none;
     padding: var(--default-padding);
     border-radius: var(--default-border-radius);
 }
 .footer__link:hover {
-    background-color: var(--warm-grey);
+    background-color: var(--hover-bg);
 }
 
 /* phone */
 @media (max-width: 800px) {
+    main {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
     .nav-animation {
         flex-direction: column;
         align-items: center;
@@ -189,7 +170,16 @@ h1 {
         flex-wrap: wrap;
     }
     .hero {
-        flex-direction: column;
+        flex-direction: column-reverse; /* pic on top */
+        max-width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    .hero__image {
+        align-self: center;
+    }
+    .hero__list {
+        padding-left: 20px;
     }
     .footer {
         flex-direction: column;
